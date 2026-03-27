@@ -1,0 +1,13 @@
+simpy>=4.1.1
+streamlit>=1.32.0
+plotly>=5.20.0
+pandas>=2.2.0
+numpy>=1.26.0
+scikit-optimize>=0.9.0
+matplotlib>=3.8.0
+rich>=13.7.0
+
+
+#venv\Scripts\activate
+#python run_simulation.py
+#streamlit run dashboard/app.py
